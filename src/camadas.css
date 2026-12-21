@@ -1,1 +1,78 @@
-@layer base, layout, componentes, utilitarios;
+@layer componentes {
+  header,
+  .cabecalho {
+    background: var(--cor-fundo-suave);
+    border-bottom: 1px solid var(--cor-borda);
+  }
+
+  main {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: var(--espaco-4);
+  }
+
+  section,
+  .bloco-produtor,
+  .cartao-produto {
+    background: var(--cor-superficie);
+    border: 1px solid var(--cor-borda);
+    border-radius: var(--raio);
+    padding: var(--espaco-4);
+    margin-bottom: var(--espaco-4);
+  }
+
+  fieldset {
+    background: var(--cor-fundo-suave);
+    border: 1px solid var(--cor-borda);
+    border-radius: var(--raio);
+    padding: var(--espaco-4);
+    margin: var(--espaco-4) 0;
+  }
+
+  legend {
+    font-weight: 600;
+    color: var(--cor-texto);
+    padding: 0 var(--espaco-1);
+  }
+
+  button {
+    background: var(--cor-primaria);
+    color: var(--cor-primaria-texto);
+    border: 1px solid transparent;
+    border-radius: var(--raio);
+    padding: 0.45rem 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  button:hover:not(:disabled) {
+    background: var(--cor-primaria-hover);
+  }
+
+  button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+  }
+
+  input,
+  select,
+  textarea {
+    background: var(--cor-superficie);
+    color: var(--cor-texto);
+    border: 1px solid var(--cor-borda);
+    border-radius: var(--raio);
+    padding: 0.4rem 0.6rem;
+  }
+
+  a {
+    color: var(--cor-primaria);
+  }
+
+  footer {
+    margin-top: var(--espaco-6);
+    padding: var(--espaco-4);
+    background: var(--cor-fundo-suave);
+    border-top: 1px solid var(--cor-borda);
+    color: var(--cor-texto-muted);
+  }
+}
