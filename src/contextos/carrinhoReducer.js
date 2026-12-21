@@ -10,7 +10,11 @@ export function validarQuantidadeItem({
   estoque,
   quantidadeAtualNoCarrinho = 0,
 }) {
-  const quantidade = Number(quantidadeBruta);
+  const textoNormalizado =
+    typeof quantidadeBruta === "string"
+      ? quantidadeBruta.trim().replace(",", ".")
+      : quantidadeBruta;
+  const quantidade = Number(textoNormalizado);
 
   if (!Number.isFinite(quantidade) || quantidade <= 0) {
     return { ok: false, motivo: "Informe uma quantidade maior que zero." };
@@ -118,7 +122,12 @@ export function carrinhoReducer(estado, acao) {
       const item = estado.find((entry) => entry.id === id);
       if (!item) return estado;
 
-      const num = Number(quantidade);
+      const textoNormalizado =
+        typeof quantidade === "string"
+          ? quantidade.trim().replace(",", ".")
+          : quantidade;
+      const num = Number(textoNormalizado);
+
       if (!Number.isFinite(num) || num <= 0) {
         return estado.filter((entry) => entry.id !== id);
       }
