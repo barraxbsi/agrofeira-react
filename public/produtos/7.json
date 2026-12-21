@@ -1,15 +1,18 @@
 {
   "id": "7",
   "nome": "Farinha de Mandioca D'Água",
+  "variedade": "D'Água artesanal",
   "descricao": "Torrada artesanalmente em Paragominas, crocante e ideal para o dia a dia.",
+  "foto": "/agrofeira-react/farinha.jpg",
+  "conservacao": "Manter em local seco e arejado, em pote bem fechado.",
   "preco": 14.5,
   "unidade": "kg",
   "categoria": "farinhas",
   "safra": true,
+  "safraTexto": "de dezembro a abril",
+  "safraInicio": 12,
+  "safraFim": 4,
   "estoque": 25,
-  "produtor": {
-    "id": "1",
-    "nome": "Sítio São Domingos",
-    "localidade": "Paragominas, PA"
-  }
+  "produtorId": "1",
+  "produtorNome": "Sítio São Domingos"
 }
