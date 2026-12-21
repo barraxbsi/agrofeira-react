@@ -157,7 +157,8 @@ export function Catalogo() {
                     className="cartao-produto"
                     data-esgotado={esgotado ? "sim" : "nao"}
                   >
-                    <Link className="cartao-produto__link" to={`/produto/${produto.id}`}>`n                      <img
+                    <Link className="cartao-produto__link" to={`/produto/${produto.id}`}>
+                      <img
                         src={produto.foto}
                         alt={produto.fotoAlt}
                         className="cartao-produto__foto"
