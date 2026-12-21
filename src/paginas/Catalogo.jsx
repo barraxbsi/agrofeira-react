@@ -157,8 +157,7 @@ export function Catalogo() {
                     className="cartao-produto"
                     data-esgotado={esgotado ? "sim" : "nao"}
                   >
-                    <Link className="cartao-produto__link" to={`/produto/${produto.id}`}>git add
-                      <img
+                    <Link className="cartao-produto__link" to={`/produto/${produto.id}`}>`n                      <img
                         src={produto.foto}
                         alt={produto.fotoAlt}
                         className="cartao-produto__foto"
