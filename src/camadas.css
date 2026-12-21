@@ -1,7 +1,14 @@
 @layer componentes {
+  .casca {
+    min-height: 100dvh;
+    background: var(--cor-fundo);
+    color: var(--cor-texto);
+  }
+
   header,
   .cabecalho {
     background: var(--cor-fundo-suave);
+    color: var(--cor-texto);
     border-bottom: 1px solid var(--cor-borda);
   }
 
@@ -9,6 +16,9 @@
     max-width: 960px;
     margin: 0 auto;
     padding: var(--espaco-4);
+    background: var(--cor-superficie);
+    color: var(--cor-texto);
+    border-radius: var(--raio);
   }
 
   section,
@@ -33,6 +43,15 @@
     font-weight: 600;
     color: var(--cor-texto);
     padding: 0 var(--espaco-1);
+  }
+
+  label,
+  p,
+  li,
+  h1,
+  h2,
+  h3 {
+    color: var(--cor-texto);
   }
 
   button {
@@ -64,7 +83,13 @@
     padding: 0.4rem 0.6rem;
   }
 
-  a {
+  input[type="radio"],
+  input[type="checkbox"] {
+    accent-color: var(--cor-primaria);
+    padding: 0;
+  }
+
+  :is(header, footer, main) a {
     color: var(--cor-primaria);
   }
 

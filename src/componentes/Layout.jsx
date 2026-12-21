@@ -10,11 +10,12 @@ export function Layout() {
   return (
     <div className="casca" data-tema={tema}>
       <header className="cabecalho">
-        <NavLink to="/" end>Início</NavLink>
-        <NavLink to="/catalogo">Catálogo</NavLink>
-        <NavLink to="/pedidos">Meus pedidos</NavLink>
-        <NavLink to="/carrinho">Carrinho ({itens.length})</NavLink>
-
+        <nav aria-label="Navegação principal">
+          <NavLink to="/" end>Início</NavLink>
+          <NavLink to="/catalogo">Catálogo</NavLink>
+          <NavLink to="/pedidos">Meus pedidos</NavLink>
+          <NavLink to="/carrinho">Carrinho ({itens.length})</NavLink>
+        </nav>
         <button
           type="button"
           onClick={alternarTema}
