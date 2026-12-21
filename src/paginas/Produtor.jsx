@@ -1,5 +1,8 @@
 import { Link, useParams } from "react-router-dom";
 import { useApi } from "../hooks/useApi";
+const url = id
+  ? `${import.meta.env.BASE_URL}produtos/${encodeURIComponent(id)}.json`
+  : null;
 
 function formatarBRL(valor) {
   return Number(valor ?? 0).toLocaleString("pt-BR", {
@@ -23,7 +26,9 @@ function renderPonto(ponto, index) {
 
 export function Produtor() {
   const { id } = useParams();
-  const url = id ? `/produtores/${encodeURIComponent(id)}.json` : null;
+  const url = id
+  ? `${import.meta.env.BASE_URL}produtores/${encodeURIComponent(id)}.json`
+  : null;
   const { data: produtor, status, loading, error } = useApi(url);
 
   if (loading) {
