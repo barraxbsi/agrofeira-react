@@ -1,8 +1,5 @@
 import { Link, useParams } from "react-router-dom";
 import { useApi } from "../hooks/useApi";
-const url = id
-  ? `${import.meta.env.BASE_URL}produtos/${encodeURIComponent(id)}.json`
-  : null;
 
 function formatarBRL(valor) {
   return Number(valor ?? 0).toLocaleString("pt-BR", {

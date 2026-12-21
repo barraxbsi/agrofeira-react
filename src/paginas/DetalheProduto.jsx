@@ -1,9 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { useApi } from "../hooks/useApi";
-const url = id
-  ? `${import.meta.env.BASE_URL}produtos/${encodeURIComponent(id)}.json`
-  : null;
 
 function formatarSafra(produto) {
   if (produto.safraTexto) return produto.safraTexto;
