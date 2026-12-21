@@ -1,0 +1,32 @@
+[
+  {
+    "id": "7",
+    "nome": "Farinha de Mandioca D'Água",
+    "preco": 14.5,
+    "unidade": "kg",
+    "categoria": "farinhas",
+    "safra": true,
+    "produtorId": "1",
+    "produtorNome": "Sítio São Domingos"
+  },
+  {
+    "id": "1",
+    "nome": "Açaí Batido Regional",
+    "preco": 22.0,
+    "unidade": "L",
+    "categoria": "frutas",
+    "safra": true,
+    "produtorId": "1",
+    "produtorNome": "Sítio São Domingos"
+  },
+  {
+    "id": "2",
+    "nome": "Mel Silvestre Orgânico",
+    "preco": 28.0,
+    "unidade": "pote 500g",
+    "categoria": "mel",
+    "safra": false,
+    "produtorId": "2",
+    "produtorNome": "Apiário Capim"
+  }
+]

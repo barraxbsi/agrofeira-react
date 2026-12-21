@@ -1,0 +1,10 @@
+{
+  "id": "1",
+  "nome": "Sítio São Domingos",
+  "localidade": "Paragominas, PA",
+  "bio": "Produção familiar com foco em mandioca, frutas regionais e manejo sustentável.",
+  "produtos": [
+    { "id": "7", "nome": "Farinha de Mandioca D'Água", "preco": 14.5, "unidade": "kg" },
+    { "id": "1", "nome": "Açaí Batido Regional", "preco": 22.0, "unidade": "L" }
+  ]
+}

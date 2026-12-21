@@ -1,0 +1,6 @@
+[
+  { "id": "frutas", "nome": "Frutas" },
+  { "id": "farinhas", "nome": "Farinhas e derivados" },
+  { "id": "mel", "nome": "Mel e abelhas" },
+  { "id": "hortalicas", "nome": "Hortaliças" }
+]

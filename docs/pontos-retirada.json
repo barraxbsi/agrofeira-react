@@ -1,0 +1,14 @@
+[
+  {
+    "id": "feira-central",
+    "nome": "Feira Central de Paragominas",
+    "endereco": "Centro, Paragominas - PA",
+    "horario": "Sábados, 06h às 12h"
+  },
+  {
+    "id": "praca-cidada",
+    "nome": "Praça Cidadã",
+    "endereco": "Av. das Palmeiras, Paragominas - PA",
+    "horario": "Quartas e sextas, 16h às 20h"
+  }
+]
